@@ -1,0 +1,3 @@
+# UE5 projects
+This repository contains all my UE4/5 projects I created before going to college. \
+This his how I started progmramming, so there are many "cute things" in them. For example, back then I didn't know what was the purpose of the .sln file on Windows, so I added it to the .gitignore. Additionally, I pushed all assets to the repo, so they weight a lot (though to be fair, I never came back to the UE after that, so I don't know what is the correct way). Still , I spend some time on them so I keep them here.
